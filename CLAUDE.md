@@ -16,6 +16,6 @@ Consulting is a secondary offer. Keep it small on the page.
 - The name comes from 智 (wisdom): 知 "know" written above 日 "sun".
 
 ## Site
-- A single page (preferred), or at most 5 pages. Static and SEO-optimized, not a web app. Next.js static export, deployed to GitHub Pages on every push to master.
+- A single page (preferred), or at most 5 pages. Static and SEO-optimized, not a web app. Next.js static export, deployed to GitHub Pages on every push to master by `.github/workflows/deploy.yml`. The repo's Pages source must stay "GitHub Actions": branch deploy would publish the unbuilt master branch (a 404), and with both on they race and the last one wins.
 - Pages from before the 2026 redesign are in `pre2026/`, condensed in `docs/old_index_ideas.md` and `docs/old_index.md`. The consulting-first version is tagged `2026-v1-consulting`.
 - The current outline is in `docs/homepage.md`. Positioning decisions (company vs studio, headline, local) and open questions are in `docs/business.md`.
