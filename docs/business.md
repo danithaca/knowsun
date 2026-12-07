@@ -69,7 +69,7 @@ Length: 2 lines on every screen ("AI software from" / "Ann Arbor, Michigan.").
 - Metadata and structured data: founded 2011 in Ann Arbor; areas served are Ann Arbor, Michigan and the Midwest.
 
 ## Open questions
-- **AWS status.** LinkedIn lists AWS as current. The bio is worded so it reads correctly either way ("Over a decade at Amazon Web Services, he was on the launch teams of…"). Decide whether to say it outright.
-- **Founder or co-founder.** LinkedIn says "Co-Founder" of Knowsun; the site says "Founder".
+- ~~AWS status~~ Decided 2026-12-06: Daniel will be leaving AWS by the time the site gains traction, so the past-tense history ("From 2016 the company was mostly quiet while Daniel worked on AI at Amazon Web Services") stays. No need to announce it.
+- ~~Founder or co-founder~~ Decided 2026-12-06: "Founder" is fine, though LinkedIn says "Co-Founder".
 - **Who we want to collaborate with.** Still open, so the copy stays broad.
 - **The next product.** Replace the "on the workbench" teaser when it launches. The teaser currently says 2027.
