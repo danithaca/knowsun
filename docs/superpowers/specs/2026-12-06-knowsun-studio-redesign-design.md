@@ -31,3 +31,10 @@ Exact copy wording, typography details, icon drawings, spacing.
 
 ## Follow-up (other repo)
 Link "Knowsun LLC" in Mikipage's landing footer (en/es/zh) to https://knowsun.com.
+
+## Revision (2026-12-06, after Daniel's review)
+- **Company, not studio.** "Studio" suggests a side project or an agency for hire. People trusting Mikipage with their notes need to see a lasting business, so the page now says "Michigan software company", founded 2011.
+- **No "small".** The first headline ("We make small, useful software with AI.") undersold Mikipage, which is minimalist, not small in scope. New H1: "AI software, made in Ann Arbor since 2011." It covers trust (since 2011), what we do (AI software) and the local hook (Ann Arbor).
+- **Local stands out.** The hero subhead, the "Build something together" card (Ann Arbor, Detroit, Michigan, Midwest, coffee) and the metadata now lead with place.
+- **Trust facts in Team:** started in 2011; independent with no outside investors (mirrors Mikipage's About page); name story 智 = 知 (know) over 日 (sun).
+- The purpose of the page now lives in `CLAUDE.md`.

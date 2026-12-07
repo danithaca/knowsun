@@ -4,20 +4,20 @@
 
 ## Primary job
 
-Mikipage.com's footer says "Mikipage is a product of Knowsun LLC." A visitor who follows that should learn within one screen that Knowsun built Mikipage and who is behind it. Secondary jobs: invite collaboration on new ventures; keep a small door open for consulting.
+See the purpose in `CLAUDE.md`. In short: (1) someone who follows "Mikipage is a product of Knowsun LLC" learns within one screen who the company is and trusts it to last; (2) an open call for connections, with Ann Arbor / Michigan / Midwest standing out. Consulting is a small secondary door. Knowsun is presented as a **company** (founded 2011), not a studio.
 
 ## Sections (single page)
 
 | # | Section | Anchor | Content |
 |---|---|---|---|
 | 1 | Nav | — | Logo, Mikipage, Team, Work with us, "Say hello" |
-| 2 | Hero | `#top` | "We make small, useful software with AI." Studio in Ann Arbor; first product is Mikipage. Visit Mikipage / Work with us. Rising sun on an amber horizon. |
+| 2 | Hero | `#top` | "AI software, made in Ann Arbor since 2011." Michigan software company; makes and runs Mikipage; glad to meet people building in the Midwest. Visit Mikipage / Work with us. Rising sun on an amber horizon. |
 | 3 | Mikipage | `#mikipage` | "Found us through Mikipage?" note, logo + Public beta, "Never organize your notes again.", 3 features (Mikipage's own copy), demo video with captions. |
 | 4 | What's next | `#next` | One dashed card: a second product is on the workbench for 2027. Not named. |
-| 5 | Team | `#team` | Daniel Zhou, PhD, Founder. Painted portrait, short AWS / UMich bio, "small on purpose". |
-| 6 | Work with us | `#work` | Primary: Build something together (co-building, co-founding). Secondary: Consulting, now and then. |
+| 5 | Team | `#team` | "Started in Ann Arbor in 2011" line, Daniel Zhou, PhD, Founder, painted portrait, AWS / UMich bio, independence note (no outside investors), name story 智 = 知 over 日. |
+| 6 | Work with us | `#work` | Primary: Build something together (co-building, co-founding), with a local call: Ann Arbor, Detroit, Michigan, Midwest, coffee. Secondary: Consulting, now and then. |
 | 7 | Contact | `#contact` | Formspree form (name, email, topic, message) + support@knowsun.com. Mikipage product help points to mikipage.com. |
-| 8 | Footer | — | © Knowsun LLC, Ann Arbor, Michigan · Mikipage · email |
+| 8 | Footer | — | © 2011–{year} Knowsun LLC, Ann Arbor, Michigan · Mikipage · email |
 
 ## Brand
 

@@ -15,9 +15,9 @@ const figtree = Figtree({
   display: "swap",
 });
 
-const TITLE = "Knowsun — the software studio behind Mikipage";
+const TITLE = "Knowsun LLC — the Ann Arbor company behind Mikipage";
 const DESCRIPTION =
-  "Knowsun LLC is an independent software studio in Ann Arbor, Michigan. We make Mikipage, the notes app where AI does the organizing, and we're open to building new products with others.";
+  "Knowsun LLC is a Michigan software company, building with AI in Ann Arbor since 2011. We make and run Mikipage, the notes app where AI does the organizing, and we like meeting people building in Michigan and the Midwest.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -27,9 +27,11 @@ export const metadata: Metadata = {
     "Knowsun LLC",
     "Mikipage",
     "AI notes app",
-    "software studio",
+    "Ann Arbor software company",
+    "Michigan AI company",
     "Ann Arbor",
     "Michigan",
+    "Midwest",
     "Daniel Zhou",
     "AI consulting",
   ],
@@ -65,6 +67,9 @@ const jsonLd = {
       logo: "https://knowsun.com/favicon.svg",
       email: "support@knowsun.com",
       description: DESCRIPTION,
+      foundingDate: "2011",
+      foundingLocation: { "@type": "Place", name: "Ann Arbor, Michigan" },
+      areaServed: ["Ann Arbor", "Michigan", "Midwest United States"],
       address: {
         "@type": "PostalAddress",
         addressLocality: "Ann Arbor",

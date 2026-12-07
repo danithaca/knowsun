@@ -13,8 +13,11 @@ export default function WorkWithUs() {
             <h3 className="mt-5 text-2xl font-extrabold md:text-3xl">Build something together</h3>
             <p className="mt-4 max-w-[34rem] text-lg text-slate">
               Have an idea, deep knowledge of a field, or a problem that deserves a product? We like getting
-              involved early, as co-builders, co-founders, or a second pair of eyes. If it might fit, tell us
-              about it.
+              involved early, as co-builders, co-founders, or a second pair of eyes.
+            </p>
+            <p className="mt-4 max-w-[34rem] text-lg text-slate">
+              We especially want to meet people in Ann Arbor, Detroit, and across Michigan and the Midwest.
+              If you&rsquo;re nearby, let&rsquo;s get coffee.
             </p>
             <a href="#contact" className={`mt-8 ${buttonPrimary}`}>
               Tell us your idea
