@@ -17,4 +17,4 @@ Consulting is a secondary offer. Keep it small on the page.
 ## Site
 - A single page (preferred), or at most 5 pages. Static and SEO-optimized, not a web app. Next.js static export, deployed to GitHub Pages on every push to master.
 - Pages from before the 2026 redesign are in `pre2026/`, condensed in `docs/old_index_ideas.md` and `docs/old_index.md`. The consulting-first version is tagged `2026-v1-consulting`.
-- The current outline is in `docs/homepage.md`.
+- The current outline is in `docs/homepage.md`. Positioning decisions (company vs studio, headline, local) and open questions are in `docs/business.md`.
