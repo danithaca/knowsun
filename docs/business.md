@@ -33,8 +33,8 @@ We considered calling Knowsun a "software studio" or "product studio".
 | "We make small, useful software with AI." | Rejected: "small" undersells Mikipage. |
 | "AI software, made in Ann Arbor since 2011." | Good, but "Ann Arbor" alone doesn't place us for readers outside Michigan. |
 | "AI software, made in Ann Arbor, Michigan, since 2011." | Rejected: correct, but three commas make it choppy at headline size. |
-| "AI software from Ann Arbor, Michigan. Since 2011." | Considered: one comma, but two clipped sentences. |
-| **"Building AI software in Ann Arbor, Michigan since 2011."** | **Current** (Daniel's pick). One sentence, one comma. |
+| "Building AI software in Ann Arbor, Michigan since 2011." | Rejected: reads well, but 5 lines on a phone. |
+| **"AI software from Ann Arbor, Michigan. Since 2011."** | **Current.** 2 lines on wide screens, 3 on tablets and phones. |
 | "A Michigan AI company, since 2011." | Alternative: shorter, loses the town. |
 
 Why "Ann Arbor, Michigan" and not just "Ann Arbor":
@@ -45,7 +45,12 @@ Why "Ann Arbor, Michigan" and not just "Ann Arbor":
 
 "Since 2011" stays in the headline because it is the single strongest trust signal for a product user.
 
-Punctuation: keep headline commas to a minimum. Strict style wants a comma after "Michigan" when the sentence continues; we drop it on purpose, as many headlines do, because it reads cleaner.
+Punctuation: keep headline commas to a minimum. A city-and-state pair needs a comma after the state when the sentence continues, so end the sentence after the state instead.
+
+Length: at most 3 lines on any screen, 2 where there's room.
+- "Ann Arbor, Michigan." never breaks; the font size scales with the screen so it always fits on one line.
+- A 2-line headline on a phone would need body-size type (about 17px), so 3 lines is the floor there.
+- Measured sizes: about 25px at 320px wide, 31px at 390px, capped at 56px on desktop.
 
 ## The name
 "Knowsun" comes from the Chinese character 智, "wisdom": 知 (to know) written above 日 (the sun). The sun in the logo and the hero art follows from that. The site mentions it in one line in the team section.
