@@ -1,31 +1,103 @@
 @import "tailwindcss";
 
+/* ── Tokens ──────────────────────────────────────────────
+   Daylight: page base, nearly white with a little warmth.
+   Morning:  alternate section tint, pale cool blue.
+   Ink:      Knowsun navy, all text and the logo.
+   Slate:    secondary text (≈7:1 on Daylight).
+   Link:     text-safe blue for links and focus.
+   Sky/Sun:  graphic-only accents (too light for text).        */
 :root {
-  --navy: #0C1B3A;
-  --blue: #1E8FFF;
-  --blue-light: #00C8FF;
-  --white: #ffffff;
-  --gray: #8A9BBE;
-  --navy-light: #162548;
+  --daylight: #fdfbf6;
+  --morning: #f3f6fb;
+  --ink: #0c1b3a;
+  --slate: #4a5672;
+  --link: #0b6bcb;
+  --sky: #1e8fff;
+  --sun: #f5a524;
+  --line: #e2e6ee;
 }
 
 @theme inline {
-  --font-sans: var(--font-montserrat);
-  --color-navy: var(--navy);
-  --color-blue: var(--blue);
-  --color-blue-light: var(--blue-light);
-}
-
-* {
-  box-sizing: border-box;
+  --font-sans: var(--font-figtree);
+  --font-display: var(--font-montserrat);
+  --color-daylight: var(--daylight);
+  --color-morning: var(--morning);
+  --color-ink: var(--ink);
+  --color-slate: var(--slate);
+  --color-link: var(--link);
+  --color-sky: var(--sky);
+  --color-sun: var(--sun);
+  --color-line: var(--line);
 }
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
 }
 
 body {
-  background: var(--navy);
-  color: var(--white);
-  font-family: var(--font-montserrat), Montserrat, sans-serif;
+  background: var(--daylight);
+  color: var(--ink);
+  font-family: var(--font-figtree), system-ui, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--font-montserrat), system-ui, sans-serif;
+  letter-spacing: -0.025em;
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* ── Hero sun: one orchestrated moment ───────────────────
+   The sun rises once on load; its rays turn very slowly.   */
+@keyframes sunrise {
+  from {
+    transform: translateY(18%);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@keyframes turn {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.sun-rise {
+  animation: sunrise 1.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+
+.sun-rays {
+  transform-origin: 300px 300px;
+  transform-box: view-box;
+  animation: turn 160s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .sun-rise,
+  .sun-rays {
+    animation: none;
+  }
 }

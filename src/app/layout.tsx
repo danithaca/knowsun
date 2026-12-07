@@ -1,123 +1,118 @@
 import type { Metadata } from "next";
-import { Montserrat } from "next/font/google";
+import { Figtree, Montserrat } from "next/font/google";
 import "./globals.css";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
+  weight: ["600", "700", "800"],
   variable: "--font-montserrat",
   display: "swap",
 });
 
+const figtree = Figtree({
+  subsets: ["latin"],
+  variable: "--font-figtree",
+  display: "swap",
+});
+
+const TITLE = "Knowsun — the software studio behind Mikipage";
+const DESCRIPTION =
+  "Knowsun LLC is an independent software studio in Ann Arbor, Michigan. We make Mikipage, the notes app where AI does the organizing, and we're open to building new products with others.";
+
 export const metadata: Metadata = {
-  title: "Knowsun Consulting — AI-First. Human-Centered. Built for Your Business.",
-  description:
-    "Knowsun is a boutique AI/ML consulting firm helping small and mid-sized businesses in Michigan and the Midwest build AI-first products and workflows. Led by Dr. Daniel Zhou, PhD Human-Centered AI, former Amazon AWS.",
+  title: TITLE,
+  description: DESCRIPTION,
   keywords: [
-    "AI consulting",
-    "ML consulting",
-    "Michigan",
+    "Knowsun",
+    "Knowsun LLC",
+    "Mikipage",
+    "AI notes app",
+    "software studio",
     "Ann Arbor",
-    "Midwest",
-    "small business AI",
-    "human-centered AI",
-    "AWS",
-    "Ann Arbor consulting",
-    "Michigan AI consulting",
+    "Michigan",
+    "Daniel Zhou",
+    "AI consulting",
   ],
   metadataBase: new URL("https://knowsun.com"),
-  alternates: {
-    canonical: "/",
-  },
-  robots: {
-    index: true,
-    follow: true,
-    googleBot: {
-      index: true,
-      follow: true,
-    },
-  },
+  alternates: { canonical: "/" },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   openGraph: {
-    title: "Knowsun Consulting — AI-First Consulting for Small & Mid-Sized Businesses",
-    description:
-      "Boutique AI/ML consulting in Michigan. Led by Dr. Daniel Zhou, former Amazon AWS. We pass AI productivity gains directly to you.",
+    title: TITLE,
+    description: DESCRIPTION,
     url: "https://knowsun.com",
-    siteName: "Knowsun Consulting",
+    siteName: "Knowsun",
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Knowsun Consulting — AI-First. Human-Centered. Built for Your Business.",
-    description:
-      "Boutique AI/ML consulting in Michigan & the Midwest. Led by Dr. Daniel Zhou, former Amazon AWS.",
+    title: TITLE,
+    description: DESCRIPTION,
   },
-  icons: {
-    icon: "/favicon.svg",
-  },
+  icons: { icon: "/favicon.svg" },
 };
+
+const ORG_ID = "https://knowsun.com/#organization";
 
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "ProfessionalService",
-      "@id": "https://knowsun.com/#organization",
-      name: "Knowsun Consulting",
+      "@type": "Organization",
+      "@id": ORG_ID,
+      name: "Knowsun LLC",
+      alternateName: "Knowsun",
       url: "https://knowsun.com",
       logo: "https://knowsun.com/favicon.svg",
-      description:
-        "Boutique AI/ML consulting firm helping small and mid-sized businesses in Michigan and the Midwest build AI-first products and workflows.",
+      email: "support@knowsun.com",
+      description: DESCRIPTION,
       address: {
         "@type": "PostalAddress",
         addressLocality: "Ann Arbor",
         addressRegion: "MI",
         addressCountry: "US",
       },
-      areaServed: [
-        { "@type": "State", name: "Michigan" },
-        { "@type": "AdministrativeArea", name: "Midwest" },
-      ],
-      serviceType: "AI Consulting",
-      knowsAbout: [
-        "Artificial Intelligence",
-        "Machine Learning",
-        "AI Strategy",
-        "AWS",
-        "Human-Centered AI",
-      ],
-      founder: {
-        "@type": "Person",
-        name: "Dr. Daniel Zhou",
-        jobTitle: "Founder & Principal AI Consultant",
-        alumniOf: "Amazon AWS",
-      },
-      sameAs: ["https://knowsun.com"],
+      founder: { "@id": "https://knowsun.com/#daniel-zhou" },
+      owns: { "@id": "https://mikipage.com/#app" },
+    },
+    {
+      "@type": "Person",
+      "@id": "https://knowsun.com/#daniel-zhou",
+      name: "Daniel Zhou",
+      honorificSuffix: "PhD",
+      jobTitle: "Founder",
+      image: "https://knowsun.com/team/daniel.jpg",
+      worksFor: { "@id": ORG_ID },
+      alumniOf: { "@type": "CollegeOrUniversity", name: "University of Michigan" },
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://mikipage.com/#app",
+      name: "Mikipage",
+      url: "https://mikipage.com",
+      applicationCategory: "ProductivityApplication",
+      operatingSystem: "Web",
+      description:
+        "Never organize your notes again. Write on your own or with family and friends. AI finds what you need and gathers each topic into a page.",
+      publisher: { "@id": ORG_ID },
+      creator: { "@id": ORG_ID },
     },
     {
       "@type": "WebSite",
       "@id": "https://knowsun.com/#website",
       url: "https://knowsun.com",
-      name: "Knowsun Consulting",
-      publisher: { "@id": "https://knowsun.com/#organization" },
+      name: "Knowsun",
+      publisher: { "@id": ORG_ID },
     },
   ],
 };
 
-export default function RootLayout({
-  children,
-}: Readonly<{
-  children: React.ReactNode;
-}>) {
+export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" className={`${montserrat.variable} ${figtree.variable}`}>
       <head>
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-        />
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       </head>
-      <body className={`${montserrat.variable} font-sans antialiased`}>
-        {children}
-      </body>
+      <body className="antialiased">{children}</body>
     </html>
   );
 }
