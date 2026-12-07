@@ -34,7 +34,8 @@ We considered calling Knowsun a "software studio" or "product studio".
 | "AI software, made in Ann Arbor since 2011." | Good, but "Ann Arbor" alone doesn't place us for readers outside Michigan. |
 | "AI software, made in Ann Arbor, Michigan, since 2011." | Rejected: correct, but three commas make it choppy at headline size. |
 | "Building AI software in Ann Arbor, Michigan since 2011." | Rejected: reads well, but 5 lines on a phone. |
-| **"AI software from Ann Arbor, Michigan. Since 2011."** | **Current.** 2 lines on wide screens, 3 on tablets and phones. |
+| "AI software from Ann Arbor, Michigan. Since 2011." | Replaced: 3 lines on phones, and a big "Since 2011" invites "15 years and one product?" (see below). |
+| **"AI software from Ann Arbor, Michigan."** | **Current.** 2 lines on every screen. |
 | "A Michigan AI company, since 2011." | Alternative: shorter, loses the town. |
 
 Why "Ann Arbor, Michigan" and not just "Ann Arbor":
@@ -43,14 +44,20 @@ Why "Ann Arbor, Michigan" and not just "Ann Arbor":
 - The college-town link is an asset: Daniel's PhD and early work came out of the University of Michigan.
 - Cost: a longer headline that runs to one more line on phones. Worth it.
 
-"Since 2011" stays in the headline because it is the single strongest trust signal for a product user.
+### "Since 2011": a fact, not a headline
+The company has existed since 2011, but it was mostly dormant from 2016 while Daniel worked at AWS, and today its only product is Mikipage. A headline that says "Since 2011" next to one product in public beta invites skepticism ("15 years and this is it?"), and copy implying 15 years of steady work would be padding.
+- **Decision:** keep 2011, but tell the history honestly instead of headlining it. The Team section has a short dated history: founded 2011; about five years of software for startups and open-source recommender tools; mostly quiet from 2016 while Daniel worked on AI at AWS; now building its own products, starting with Mikipage. A visible quiet period reads as honest; an unexplained gap reads as padding.
+- 2011 also stays where it's just a fact: the footer copyright, `foundingDate` in structured data, and "founded in 2011" in the meta description.
+- **Don't name old clients.** That work is years old. Keep the history general ("startups", "open-source tools").
+- **Don't say "references available on request".** It reads like a consulting résumé, product users never ask, and it sounds defensive.
+- Avoid wording like "building with AI since 2011" or "fifteen years on", which implies continuous work.
 
 Punctuation: keep headline commas to a minimum. A city-and-state pair needs a comma after the state when the sentence continues, so end the sentence after the state instead.
 
-Length: at most 3 lines on any screen, 2 where there's room.
+Length: 2 lines on every screen ("AI software from" / "Ann Arbor, Michigan.").
 - "Ann Arbor, Michigan." never breaks; the font size scales with the screen so it always fits on one line.
-- A 2-line headline on a phone would need body-size type (about 17px), so 3 lines is the floor there.
-- Measured sizes: about 25px at 320px wide, 31px at 390px, capped at 56px on desktop.
+- Measured sizes: about 25px at 320px wide, 31px at 390px, 65px at 768px, capped at 72px from about 840px up.
+- Any addition to the headline costs a line on phones. Keep it to two lines.
 
 ## The name
 "Knowsun" comes from the Chinese character 智, "wisdom": 知 (to know) written above 日 (the sun). The sun in the logo and the hero art follows from that. The site mentions it in one line in the team section.

@@ -14,8 +14,10 @@ export default function Team() {
         <div className="max-w-[40rem]">
           <h2 className={sectionHeading}>Who&rsquo;s behind it</h2>
           <p className="mt-6 text-lg text-slate">
-            Daniel Zhou started Knowsun in Ann Arbor in 2011 to do AI and machine learning work. Fifteen
-            years on, it&rsquo;s the company that builds and runs Mikipage.
+            Daniel Zhou started Knowsun in Ann Arbor in 2011. For its first five years it built software
+            for startups and wrote open-source tools for recommender systems. From 2016 the company was
+            mostly quiet while Daniel worked on AI at Amazon Web Services. Now it builds its own products,
+            starting with Mikipage.
           </p>
 
           <h3 className="mt-8 text-xl font-bold">Daniel Zhou, PhD</h3>

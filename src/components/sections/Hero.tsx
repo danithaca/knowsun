@@ -6,13 +6,11 @@ export default function Hero() {
   return (
     <section id="top" className="relative overflow-hidden border-b-2 border-sun">
       <div className={`${container} relative z-10 pt-32 pb-[clamp(15rem,30vw,21rem)] md:pt-40 lg:pb-28`}>
-        {/* Font size tracks the viewport so "Ann Arbor, Michigan." always fits one line:
-            3 lines on phones and tablets, 2 on wide screens. */}
-        <h1 className="text-[length:clamp(1.5rem,calc((100vw_-_3rem)/11),3.5rem)] font-extrabold">
-          <span className="block">
-            AI software from <span className="whitespace-nowrap">Ann Arbor, Michigan.</span>
-          </span>
-          <span className="block">Since 2011.</span>
+        {/* Two lines everywhere. The font size tracks the viewport so "Ann Arbor, Michigan."
+            always fits one line, up to a 72px cap. */}
+        <h1 className="text-[length:clamp(1.5rem,calc((100vw_-_3rem)/11),4.5rem)] font-extrabold">
+          <span className="block">AI software from</span>
+          <span className="block whitespace-nowrap">Ann Arbor, Michigan.</span>
         </h1>
         <p className="mt-7 max-w-[36rem] text-lg text-slate md:text-xl">
           Knowsun LLC makes and runs Mikipage, the notes app where AI does the organizing. We&rsquo;re

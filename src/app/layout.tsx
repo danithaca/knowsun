@@ -17,7 +17,7 @@ const figtree = Figtree({
 
 const TITLE = "Knowsun LLC — the Ann Arbor company behind Mikipage";
 const DESCRIPTION =
-  "Knowsun LLC is a Michigan software company, building with AI in Ann Arbor since 2011. We make and run Mikipage, the notes app where AI does the organizing, and we like meeting people building in Michigan and the Midwest.";
+  "Knowsun LLC is an AI software company in Ann Arbor, Michigan, founded in 2011. We make and run Mikipage, the notes app where AI does the organizing, and we like meeting people building in Michigan and the Midwest.";
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -11,10 +11,10 @@ See the purpose in `CLAUDE.md` and positioning notes in `docs/business.md`. In s
 | # | Section | Anchor | Content |
 |---|---|---|---|
 | 1 | Nav | — | Logo, Mikipage, Team, Work with us, "Say hello" |
-| 2 | Hero | `#top` | "AI software from Ann Arbor, Michigan. Since 2011." (2 lines on desktop, 3 on phones) Knowsun makes and runs Mikipage; glad to meet people building in the Midwest. Visit Mikipage / Work with us. Rising sun on an amber horizon. |
+| 2 | Hero | `#top` | "AI software from Ann Arbor, Michigan." (2 lines on every screen) Knowsun makes and runs Mikipage; glad to meet people building in the Midwest. Visit Mikipage / Work with us. Rising sun on an amber horizon. |
 | 3 | Mikipage | `#mikipage` | "Found us through Mikipage?" note, logo + Public beta, "Never organize your notes again.", 3 features (Mikipage's own copy), demo video with captions. |
 | 4 | What's next | `#next` | One dashed card: a second product is on the workbench for 2027. Not named. |
-| 5 | Team | `#team` | "Started in Ann Arbor in 2011" line, Daniel Zhou, PhD, Founder, painted portrait, AWS / UMich bio, independence note (no outside investors), name story 智 = 知 over 日. |
+| 5 | Team | `#team` | Short honest history (2011 start, startup work and open source, quiet from 2016 while Daniel was at AWS, now products), Daniel Zhou, PhD, Founder, painted portrait, AWS / UMich bio, independence note (no outside investors), name story 智 = 知 over 日. |
 | 6 | Work with us | `#work` | Primary: Build something together (co-building, co-founding), with a local call: Ann Arbor, Detroit, Michigan, Midwest, coffee. Secondary: Consulting, now and then. |
 | 7 | Contact | `#contact` | Formspree form (name, email, topic, message) + support@knowsun.com. Mikipage product help points to mikipage.com. |
 | 8 | Footer | — | © 2011–{year} Knowsun LLC, Ann Arbor, Michigan · Mikipage · email |

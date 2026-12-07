@@ -12,6 +12,7 @@ Consulting is a secondary offer. Keep it small on the page.
 - Present Knowsun as a **company**, not a "studio", because "company" signals permanence and accountability.
 - Don't describe our products as "small". Mikipage is minimalist, not small in scope.
 - Use facts that build trust: founded 2011, Ann Arbor, independent with no outside investors, and the founder's AWS and University of Michigan background.
+- Be honest about the history: the company was mostly quiet from 2016 while Daniel was at AWS. Say "founded in 2011", not "since 2011" as a headline or anything implying 15 years of continuous work.
 - The name comes from 智 (wisdom): 知 "know" written above 日 "sun".
 
 ## Site
