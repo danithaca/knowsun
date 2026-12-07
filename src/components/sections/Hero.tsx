@@ -7,8 +7,7 @@ export default function Hero() {
     <section id="top" className="relative overflow-hidden border-b-2 border-sun">
       <div className={`${container} relative z-10 pt-32 pb-[clamp(15rem,30vw,21rem)] md:pt-40 lg:pb-28`}>
         <h1 className="max-w-[16ch] text-[clamp(2.75rem,6.5vw,4.75rem)] font-extrabold">
-          AI software from Ann&nbsp;Arbor, Michigan.
-          <span className="block">Since&nbsp;2011.</span>
+          Building AI software in Ann&nbsp;Arbor, Michigan since&nbsp;2011.
         </h1>
         <p className="mt-7 max-w-[36rem] text-lg text-slate md:text-xl">
           Knowsun LLC makes and runs Mikipage, the notes app where AI does the organizing. We&rsquo;re

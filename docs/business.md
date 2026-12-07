@@ -33,8 +33,8 @@ We considered calling Knowsun a "software studio" or "product studio".
 | "We make small, useful software with AI." | Rejected: "small" undersells Mikipage. |
 | "AI software, made in Ann Arbor since 2011." | Good, but "Ann Arbor" alone doesn't place us for readers outside Michigan. |
 | "AI software, made in Ann Arbor, Michigan, since 2011." | Rejected: correct, but three commas make it choppy at headline size. |
-| **"AI software from Ann Arbor, Michigan. Since 2011."** | **Current.** "Since 2011." on its own line. One comma, which "Ann Arbor, Michigan" needs. |
-| "Building with AI in Ann Arbor since 2011." | Alternative. |
+| "AI software from Ann Arbor, Michigan. Since 2011." | Considered: one comma, but two clipped sentences. |
+| **"Building AI software in Ann Arbor, Michigan since 2011."** | **Current** (Daniel's pick). One sentence, one comma. |
 | "A Michigan AI company, since 2011." | Alternative: shorter, loses the town. |
 
 Why "Ann Arbor, Michigan" and not just "Ann Arbor":
@@ -45,7 +45,7 @@ Why "Ann Arbor, Michigan" and not just "Ann Arbor":
 
 "Since 2011" stays in the headline because it is the single strongest trust signal for a product user.
 
-Punctuation: keep headline commas to a minimum. A city-and-state pair needs a comma after the state when the sentence continues, so end the sentence after the state instead.
+Punctuation: keep headline commas to a minimum. Strict style wants a comma after "Michigan" when the sentence continues; we drop it on purpose, as many headlines do, because it reads cleaner.
 
 ## The name
 "Knowsun" comes from the Chinese character 智, "wisdom": 知 (to know) written above 日 (the sun). The sun in the logo and the hero art follows from that. The site mentions it in one line in the team section.
